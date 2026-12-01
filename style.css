@@ -803,8 +803,9 @@ nav {
   font-size: 9px;
   margin-top: 10px;
 }
+
 .fintech-content button:hover,
-.travel-content button:hover{
+.travel-content button:hover {
   transition: 1 ease-in-out;
   transform: scale(1.06);
 }
@@ -1254,7 +1255,49 @@ nav {
 
 @media (max-width: 850px) {
   .container {
-    width: calc(100% - 36px);
+    width: calc(100% - 48px);
+  }
+
+  .hero-parent {
+    min-height: 300px;
+  }
+
+  /* .scroll{
+    margin-bottom: 20px;
+  } */
+  .little {
+    text-align: center;
+    width: 90%;
+    position: absolute;
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+
+  .about {
+    margin-top: 60px;
+
+    .about-bottom {
+      height: 5vh;
+    }
+  }
+
+  .skill {
+    margin-top: -180px;
+    height: 75vh;
+  }
+
+  .project {
+    .hero-visual {
+      height: 30vh;
+    }
+  }
+
+  .projects-section {
+    margin-top: -730px;
+  }
+
+  .future {
+    height: 50vh;
   }
 }
 
